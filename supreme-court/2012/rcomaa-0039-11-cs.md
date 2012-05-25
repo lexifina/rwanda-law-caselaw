@@ -1,0 +1,82 @@
+---
+court: "Supreme Court of Rwanda"
+date: 2012-05-25
+number: "RCOMAA 0039/11/CS"
+url: "https://apis.amategeko.gov.rw/v1/site/documents-files/7734"
+source: "Rwanda Law Reform Commission, amategeko.gov.rw (Rwanda's official legal database), section 2.1 court decisions"
+title: "NTAGUNGIRA v. FINA BANK"
+court_rw: "Urukiko rw'Ikirenga"
+court_fr: "Cour suprême"
+matter: "Commercial"
+reported: "Unreported"
+languages: "rw, en"
+keywords: "Amategeko agenga amasezerano – Amasezerano y’inguzanyo – Ibihe byatanzwe na banki byo kwishyuriraho inguzanyo – Integuza – Umuburanyi ntiyakwitwaza ko yandikiye banki yamugurije iyimenyesha ko hari igihe atazajya yubahiriza itariki bunvikanye yo kwishyuriraho. ,Amategeko agenga amasezerano – Uburenganzira bw’igurisha ry’imodoka – kuba umukozi wa banki yafatiriye imodoka, hakandikwa inyandiko ziswe z’ifatira by’agateganyo ihesha nyiri iyindi tariki ntarengwa yo kwishyuriraho. Isuzumwa ry’izo nyandiko ntiribujije mu bujurire kuko Atari ikirego gishya ahubwo ari ikimenyetso gishya nacyo kitabujijwe mu bujurire"
+site: "https://www.amategeko.gov.rw/"
+---
+
+# NTAGUNGIRA v. FINA BANK
+
+RCOMAA 0039/11/CS (Supreme Court of Rwanda, 2012-05-25)
+
+NTAGUNGIRA v. FINA BANK
+[Rwanda URUKIKO RW’IKIRENGA – RCOMAA 0039/11/CS (Mugenzi, P.J., Mukandamage na Munyangeri, J.) 25 Gicurasi 2012]
+Amategeko agenga amasezerano – Amasezerano y’inguzanyo – Ibihe byatanzwe na banki byo kwishyuriraho inguzanyo – Integuza – Umuburanyi ntiyakwitwaza ko yandikiye banki yamugurije iyimenyesha ko hari igihe atazajya yubahiriza itariki bunvikanye yo kwishyuriraho. Kuba yaranditse ibaruwa akayisinyira wenyine banki itabizi, iyo baruwa ntiyafatwa nk’iyuzuza cyangwa igira icyo ihindura ku masezerano – Ntiyavuga na none ko banki yari kumuha integuza mbere yuko imodoka ifatirwa mu gihe yari yahawe itariki ntarengwa yagombaga kuba yishyuriyeho –
+Amategeko agenga amasezerano – Uburenganzira bw’igurisha ry’imodoka – kuba umukozi wa banki yafatiriye imodoka, hakandikwa inyandiko ziswe z’ifatira by’agateganyo ihesha nyiri iyindi tariki ntarengwa yo kwishyuriraho. Isuzumwa ry’izo nyandiko ntiribujije mu bujurire kuko Atari ikirego gishya ahubwo ari ikimenyetso gishya nacyo kitabujijwe mu bujurire –
+Amategeko agenga amasezerano cyangwa imirimo nshinganwa – Indishyi zishingiye mu gutakaza amahirwe – Indishyi z’igihembo cy’Avoka n’iz’ikurikiranarubanza – Uwishyuzwa agomba guhabwa indishyi zo gutakaza amihirwa kubera ko banki yamwononeye igurisha imodoka kandi yari amaze kwishyura ibirarane byose, akaba kandi yaragize ibyo atakaza akurikirana urubanza. Itegeko ryo kuwa 30/07/1888 rigenga amasezerano cyangwa imirimo nshinganwa, ingingo za 45 na 47.
+Incamake y’ikibazo: Ntagungira yagiranye na FINABANK amasezerano y’inguzanyo y’imodoka mu rwego rwa leasing ku gaciro ka 13.000.000 frws. FINA BANK yaje kwisubiza iyo modoka bituma Ntagungira ayirega mu Rukiko rw’Ubucuruzi avuga ko banki yishubije imodoka mu buryo bunyuranyije n’amategeko. Urukiko rwemeza ko FINABANK yagurishije iyo modoka kubera ko yari ayibereyemo umwenda, rutegeka ko yishyura indishyi. Ntagungira yajuririye urukiko rukuru, narwo rwemeza ko imikirize y’urubanza rwa mbere idahindutse bituma yongera kujurira mu rukiko rw’ikirenga.
+Ntagungira avuga ko yajuririye kubera ko Urukiko Rukuru rwemeje ko banki yari ifite uburenganzira bwo gusesa amasezerano, kandi we yari yayandikiye ayimenyesha yuko harigihe kwubahiriza italiki yo kwishyuriraho bitazajya bishoboka, banki ntiyabihakana. Akomeza avuga ko anenga urukiko rwemeje ko nta nteguza yagombaga kubaho mbere y’uko imodoka igurishwa. FINABANK yo ikavuga ko inyandiko Ntagungira avuga yayandikiye itayizi, ikaba itagomba kubangamirwa iyubahirizwa ry’amasezerano basinyanye. Ikomeza ivuga ko nta nteguza yagombaga kubaho mbere y’igurisha ry’imodoka kuko itariki yagombaga kwishyurirwaho yari izwi kandi mu masezerano bagiranye yavugaga ko mu gihe atishyuye, banki izisubiza imodoka yamugurije.
+Ku byerekeye kumenya niba FINABANK yari ifite uburenganzira bwo kugurisha imodoka yagurije Ntagungira, we avuga ko urukiko rwemeje yuko FINABANK yari ibifitiye uburenganzira. FINABANK ikavuga ko mu gihe yari imaze kwisubiza imodoka kuko
+
+Ntagungira atubahirije amasezerano, ntacyayibuzaga kuyigurisha. Ikongera ikavuga ko Ntagungira yashize amafaranga y’ubwishyu kuri konti mu gihe amasezerano yari yarangije guseswa n’ubwo bitari mu buryo bwanditse .Ku byerekeye indishyi, impande zombie zasabye indishyi zitandukanye ariko kuko ari FINABANK yishe amasezerano, indishyi zisuzumwa muri uru rubanza ari iza Ntagungira gusa.
+Incamake y’icyemezo: 1. Kuba uwishyuzwa atabashije kugaragaza ko bemeranyijwe ibikubiye mu ibaruwa avuga ko yandikiye banki iyimenyesha yuko hari igihe atazajya yubahiriza itariki y‘ubwishyu, ntibivuze ko banki yabyemeye mu gihe yiyandikiye wenyine iyo baruwa akanayisinya banki itabizi. Bityo, ntibivuze ko yari yemerewe kuba yakwishyura ku itariki irenze iyanditse mu masezerano.
+2. Kuba banki yishyuwe ibirarane mbere y’uko italiki yari yahaye uwishyuzwa igera, nyamara banki ikabirenga ikagurisha iyo modoka, hashize iminsi ibiri yishyuwe, ibyo byerekana ko iryo gurisha ritatewe n’uko amasezerano atubahirijwe, ahubwo ko banki ariyo yarenze ku byo impande zombi zumvikanye. Bityo, iryo gurisha rikaba ryarabaye mu buryo bunyuranyije n’amasezerano.
+3. Uwishyuzwa akwiye guhabwa indishyi na banki kubera ko yiyambaje umuburanira kandi akagira ibyo atakaza akurikiranye urubanza, ariko akaba yazigenerwa mu bushishozi bw’urukiko ku nzego eshatu, nukuvuga kuri buri rwego rw’Urukiko yaburaniyemo guhera mu Rukiko Rwisumbuye.
+Ubujurire bufite ishingiro kuri bimwe. Ubujurire bwuririye ku bundi bufite ishingiro kuri bimwe.
+Amagarama y’urubanza aherereye kuwarezwe.
+Amategeko yashingiweho Itegeko ryo kuwa 30/07/1888 rigenga amasezerano cyangwa imirimo nshinganwa, ingingo za 45 na 47.
+Nta manza zifashishijwe
+Urubanza
+I. IMITERERE Y’URUBANZA
+[1] NTAGUNGIRA Jerome yareze FINA BANK Ltd mu Rukiko rw‘Ubucuruzi kuba iyo Banki, mu buryo bunyuranyije n’amasezerano bagiranye, yarishubije imodoka camion mitsubishi Fuso yamuhaye mu rwego rwa “ leasing“ ku gaciro ka Frw 13.000.000.
+[2] Urukiko rwaciye urubanza rwemeza ko FINA BANK yagurishije iyo modoka kubera ko yari ayibereyemo umwenda ikayisubiza, rutegeka NTAGUNGIRA kwishyura FINA BANK indishyi zose hamwe zingana na 700.000 frw.
+
+[3] Ku bujurire bwa NTAGUNGIRA, Urukiko Rukuru rwemeje ko imikirize y’urubanza rwa mbere idahindutse, nibwo ajuririye Urukiko rw’Ikirenga, avuga ko Urukiko Rukuru rw’Ubucuruzi rwirengagije ubwumvikane yagiranye na Banki bw’uko igihe bavuze mu masezerano cyo kwishyuriraho gishobora kujya gihinduka, rwirengagiza ko Banki yagurishije imodoka kandi yari ifatiriwe by’agateganyo, runirengagiza ko Banki yagombaga gutanga integuza mbere yo kugurisha kuko nta tariki ntarengwa yo kwishyura yari izwi.
+[4] Urubanza rwaburanishijwe mu ruhame ku wa 24/04/2012, NTAGUNGIRA aburanirwa na Me BAKASHYAKA Gerardine, naho FINA BANK iburanirwa na Me BIMENYIMANA Eric.
+II. IBIBAZO BIGIZE URUBANZA N’ISESENGURWA RYABYO
+a. Ku byerekeye ibihe byo kwishyura Ntagungira yumvikanye na Fina Bank
+[5] NTAGUNGIRA anenga urubanza rwajuririwe kuba rwaremeje ko FINA BANK yari ifite uburenganzira bwo gusesa amasezerano kuko atishyuye mu gihe giteganyijwe, rwirengagije ko umunsi amaseserano asinywa ateganya ko NTAGUNGIRA azajya yishyura buri taliki ya 24 y’ukwezi, yandikiye iyo banki ayibwira ko hari ubwo kwubahiriza iyo taliki bitazajya bishoboka, kandi banki ntiyabihakana.
+[6] Avuga ko ibyo yabwiye Banki muri iyo baruwa byanumvikanaga kuko amasezerano yateganyaga ko ubwishyu buzajya buturuka ku bukode bw’iyo modoka, ndetse akaba ariko byanagiye bigenda akishyura iyo taliki yarenze bitewe n’igihe yishyuriwe, nyamara muri ibyo bihe imodoka ikaba itaragiye ifatwa kubera ibyo.
+[7] NTAGUNGIRA anenga kandi kuba Urukiko Rukuru rw’Ubucuruzi rwaremeje ko nta nteguza yagombaga mbere yo kugurisha kuko amasezerano yateganyaga ko ubwishyu bugomba gukorwa buri taliki ya 24 y‘ukwezi, nyamara ibyo bikaba byirengagiza ya baruwa yanditse ivuga ko iyo taliki ishobora kutubahirizwa, bityo rero integuza ikaba yari ngombwa kuko italiki y’ubwishyu itari izwi.
+[8] FINA BANK isubiza ko inyandiko NTAGUNGIRA avuga yiyandikiye akayisinya wenyine yo itabizi, kandi ko itafatwaho kuba yaremeranyijweho n’impande zombi, ikaba rero ntaho igomba kubangamira iyubahirizwa ry’amasezerano basinyanye.
+[9] FINA BANK inavuga ko nta nteguza yagombaga mbere yo kugurisha imodoka, kuko italiki NTAGUNGIRA yagombaga kwishyuriraho ya 24 yari izwi, kandi amasezerano y‘ inguzanyo akaba yarasobanuraga ko mu gihe atishyuye nk’uko byasezenanywe Banki yakwisubiza imodoka yamugurije.
+[10] Urukiko rurasanga inyandiko NTAGUNGIRA yiyandikiye akayisinya wenyine avuga ko hari ubwo atazajya abasha kwubahiriza italiki ya 24 ya buri kwezi yo kwishyura itafatwa nk’iyuzuza cyangwa igira icyo ihindura ku amasezerano bagiranye, kuko atabashije kugaragaza ko bemeranyijwe kubiyikubiyemo, kuba hari ubwo yagiye arenza iyo taliki basezeranye ntibimugireho ingaruka bikaba byafatwa gusa nko kumworohera, ariko bidasobanuye ko yemerewe kuba yakwishyura ku italiki irenze iyanditswe mu masezerano.
+
+[11] Urukiko rurasanga rero, n’ingingo NTAGUNGIRA aburanisha y’uko yagombaga guhabwa integuza mbere y’uko imodoka ifatirwa ngo igurishwe na FINA Bank ngo kuko nta taliki izwi yagombaga kujya yishyuriraho nta shingiro ifite, kuko nta cyigeze gikuraho italiki ya 24 ya buri kwezi bumvikanye mu masezerano basinye bombi.
+b. Ku kibazo cyo kumenya niba igihe Fina Bank igurisha imodoka yari ibifitiye uburenganzira.
+[12] NTAGUNGIRA avuga ko Urukiko Rukuru rw’Ubucuruzi rwemeje ko FINA BANK yari ifite uburenganzira bwo kugurisha iyo modoka, kandi yari ifatiriwe by’agateganyo, impande zombi zumvikanye igihe cyo kwishyura ibirarane (mbere y’italiki ya 24/07/2010), nyamara Banki ikaza kugurisha ku wa 21/07/2010 kandi NTAGUNGIRA yari yamaze kwishyura ibyo birarane ku wa 19/10/2010, asigaje gusa kwuzuza ubwishyu bw’ukwezi kwa 07/2010 bwari butaranageza italiki ya 24, ndetse no kuri ukwo kwezi kwa karindwi hakaba hari hasihaye gusa 57000 frw kuri 532.000 yishyurwaga ku kwezi.
+[13] Anavuga ko Banki yagiye yivuguruza, rimwe ivuga ko yagurishije imodoka kuko NTAGUNGIRA atubahirije amasezerano, ubundi ikavuga ko ari NTAGUNGIRA wayiyizaniye ngo igurishwe.
+[14] NTAGUNGIRA anavuga ko mu iburanisha mu Rukiko rw’Ubucuruzi, FINA BANK yiyemeyeye ko yakuye amafaranga y’ibirarane kuri konti ya NTAGUNGIRA nyuma y’uko ivuze ko isheshe amasezerano, nyamara amasezerano atari yarigeze aseswa.
+[15] Ku miburanire ya FINA BANK y’uko inyandiko yiswe iy’ifatira ry’agateganyo itari yaburanishijwe mu nkiko zabanje, NTAGUNGIRA avuga ko iyo myiregurire yari kugira agaciro iyo bavuga kandi bakagaragaza ko ari impimbano.
+[16] FINA BANK isubiza ko mu gihe yari imaze kwisubiza imodoka kubera ko NTAGUNGIRA atubahirije amasezerano, ntacyayibuzaga kugurisha iyo modoka, ko icyiswe ifatira ry’agateganyo kidakwiye guhabwa agaciro kuko kitaburanishijwe mbere, icyo bo bazi akaba ari inyandiko yiswe Raporo y’amahane yakorewe kuri centre Rindiro ubwo Umukozi wa FINA BANK yafatiraga iyo modoka.
+[17] FINA BANK ivuga kandi ko NTAGUNGIRA yashyize amafaranga y’ubwishyu kuri konti mu gihe amasezerano yari yarangije guseswa n’ubwo bitari mu buryo bwanditse, kuko amasezerano yateganyaga ko iseswa ryayo rishobora kuba mu buryo bwanditse cyangwa butanditse.
+[18] Urukiko rurasanga, n’ubwo NTAGUNGIRA yari afite ibirarane atarishyura mu gihe imodoka yagurijwe yafatirwaga i Rindiro ku wa 07/06/2010 n’umukozi wa FINA Bank witwa RUTIKANGA NDINDA Iddy, icyo gihe hakozwe inyandiko ebyiri kandi zombi zisinywe n’ushinzwe umutekano mu Mudugudu GATSIGAZI Richard ari nawe wahosheje amahane yari avutse kubera iyo modoka, imwe yiswe Raporo y’amahane yabereye muri centre ya Rindiro, n’indi yiswe iy’ifatira ry’agateganyo ivugwamo ko uwo mukozi wa Banki yemereye NTAGUNGIRA kuzaba yishyuye ibirarane byose bitarenze kuwa 24/07/2010, bitaba ibyo iryo fatira rikaba ryuzuye.
+
+[19] Urukiko rurasanga, kuba NTAGUNGIRA yaba ataraburanishije mbere iyo nyandiko yiswe iy’ifatira ry’agateganyo bitabuza isuzumwa ryayo mu bujurire kuko atari ikirego gishya ahubwo cyaba ari ikimenyetso gishya kitabujijwe mu bujurire1, kandi FINA BANK ikaba itanavuga ko ari inyandiko mpimbano.
+[20] Nk’uko kandi NTAGUNGIRA abiburanisha, na FINA BANK ikaba itabasha kubivuguruza, dosiye igaragaza ko NTAGUNGIRA yishyuye muri FINA BANK ibyo birarane ku wa 19/10/2010, mbere y’uko italiki yari yahawe ya 24/10/2010 igera, nyamara FINA BANK ikagurisha iyo modoka kuwa 21/10/2010, NTAGUNGIRA amaze iminsi ibiri yishyuye, ibyo bikerekana ko iryo gurisha ritatewe n’uko NTAGUNGIRA yaba atarubahirije amasezerano, ahubwo FINA BANK ariyo yarenze ku byo bari bumvikanye i Rindiro, bityo, iryo gurisha rikaba ryarabaye mu buryo bunyuranyije n’amasezerano.
+c. ku bijyanye n’indishyi zisabwa.
+[21] NTAGUNGIRA yasabye indishyi zinyuranye zishingiye ku kuba FINA BANK itarubahirije amasezerano, FINA BANK nayo, mu bujurire bwuririye ku bundi isaba 2.000.000 frw y‘indishyi z’ikurikiranarubanza, ariko nk’uko byagaragajwe haruguru ko FINA BANK ariyo yishe amasezerano, indishyi zisuzumwa gusa muri uru rubanza ni isazabwe na NTAGUNGIRA.
+[22] Mu ndishyi NTAGUNGIRA yasabye, harimo 6.550.000 frw y’indishyi mbonezamusaruro yavukijwe, zibariwe kuri 50.000 frw imodoka yakoreraga ku munsi, indishyi z’akababaro za 9.000.000 frw, 3.000.000 y’igihembo cya avoka, na 1.000.000 frw y’ikurikiranarubanza.
+[23] Ku bijyanye n’izo ndishyi, FINA BANK ivuga ko nta shingiro zifite, ikavuga ko amafaranga NTAGUNGIRA yashyize kuri konti kuwa 19/10/2004 yagiye kuri compte courant, kandi “leasing“ ifite konti yayo.
+Urukiko rurasanga, kuba FINA BANK yaragurishije imodoka yari yagurije NTAGUNGIRA mu gihe uyu yari amaze kwishyura mbere y’italiki yari yahawe, bigomba gutuma NTAGUNGIRA agenerwa indishyi kuko iyo Banki yamwononeye irenze ku byo bari bumvikanyeho, ikaba rero igomba kubitangira indishyi hashingiwe ku ngingo za 45 na 47 z’Igitabo cya gatatu cy’amategeko mbonezamubano.
+[24] Urukiko rurasanga ariko indishyi NTAGUNGIRA agomba kugenerwa atari izibariwe ku musaruro w’amafaranga avuga yari kuzakura mu mirimo y’iyo modoka ayibarira 50.000 frw buri munsi, kuko nta kigaragaza ko yari kubona inyungu ingana ityo yamaze no kwishyura banki, dore ko yanagiraga ingorane zo kuyishyura 532.000 frw ku kwezi, ahubwo yagenerwa indishyi zo kuba gusa yaravukijwe amahirwe ( perte de chance) yo kuzayibyaza inyungu, ayo mahirwe ariko akaba atagaragara kuba yari menshi nk’uko bimaze gusobanurwa, bityo, Urukiko rukaba rwamugenera indishyi zihwanye na 3.000.000 frw kubera amahirwe y’inyungu yavukijwe.
+[25] Urukiko rurasanga kandi nta ndishyi z’akababaro akwiye kugenerwa kuko n’ubwo Banki yishubije imodoka kandi ikayigurisha binyuranyije n’ibyo bari bumvikanye nyuma, nta
+1 Reba Jean Vincent, ‘’ Procédure civile’’, Dix ihuitième édition, Paris 1976, p 809, n° 625, aho agira ati: ’’… tandis que l’on peut présenter des moyens nouveaux en appel, les demandes nouvelles sont prohibées’’.
+
+n’uwakwiyibagiza ko intandaro y’ikibazo yabaye NTAGUNGIRA wari wananiwe mbere kurangiza neza inshingano ze zo kwishyurira igihe.
+[26] Naho kubyerekeye indishyi z‘igihembo cya avoka n’ikurikiranarubanza, Urukiko rurasanga NTAGUNGIRA azikwiye kuko yiyambaje umuburanira kandi akagira ibyo atakaza akurikiranye urubanza, ariko kuko bigaragarira Urukiko ko izo asaba ari ikirenga zitadafite ibindi bisobanuro, akaba yagenerwa, mu bushishozi bw’Urukiko amafaranga 400.000 kuri buri rwego rw’Urukiko yaburaniyemo guhera mu Rukiko Rwisumbuye, ni ukuvuga 1.200.000 frw ku nzego eshatu, bityo, indishyi zose NTAGUNGIRA agomba guhabwa na FINA BANK muri uru rubanza zikaba ari 4.200.00 frw.
+ICYEMEZO CY’URUKIKO
+[27] Rwemeje ko ubujurire bwa NTAGUNGIRA bufite ishingiro kuri bimwe;
+[28] Rwemeje ko ubujurire bwa FINA BANK bwuririye ku bundi nta shingiro bufite;
+[29] Rutegetse FINA BANK kwishyura NTAGUNGIRA indishyi zihwanye na 4.200.000 frw, itayatanga mu gihe cy’iminsi 20, ayo mafaranga agakurwa mu byayo ku ngufu za Leta;
+[30] Rutegetse FINA BANK kwishyura umusongongero wa Leta uhwanye na 4% y’izo ndishyi iciwe, ni ukuvuga 168.000 frw, itayatanga mu gihe cy’ukwezi ayo mafaranga agakurwa mu byayo ku ngufu za Leta;
+[31] Rutegetse FINA BANK kwishyura amagarama y’uru rubanza ahwanye na 42.600 frw,itayatanga mu gihe cy’iminsi umunani ayo mafaranga agakurwa mu byayo ku ngufu za Leta.
