@@ -1,0 +1,11 @@
+{
+  "path": "rwanda/national/caselaw",
+  "name": "Rwanda: case law",
+  "language": "rw",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "rw/national/caselaw",
+  "coverage": "3,321 decisions of the Supreme Court, Court of Appeal, High Court, Commercial High Court and other courts of Rwanda and of the ICTR, as published on amategeko.gov.rw, one file and one commit each, dated the day of the decision",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
